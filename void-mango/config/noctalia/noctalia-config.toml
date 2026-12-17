@@ -1,0 +1,233 @@
+[audio]
+enable_sounds = false
+
+[bar.default]
+end = [ "tray", "notifications", "bluetooth", "network", "volume", "battery" ]
+margin_ends = 0
+position = "left"
+shadow = false
+start = [ "recorder", "workspaces", "media" ]
+
+    [bar.default.dead_zone.actions]
+    left = "theme-mode-toggle"
+
+[battery]
+warning_threshold = 21
+
+[bluetooth]
+connection_notifications = true
+
+[brightness]
+minimum_brightness = 0.0099999997764825821
+
+[control_center]
+show_avatar_border = false
+show_session_button = false
+show_shortcut_labels = false
+sidebar_section = "none"
+width = 930
+
+[desktop_widgets]
+enabled = false
+
+[dock]
+shadow = false
+
+[location]
+auto_locate = true
+
+[lockscreen]
+fingerprint = false
+transition = [ "honeycomb" ]
+transition_duration = 3000
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 1036.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 0.0
+        input_radius = 7.0
+        layout = "compact"
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = false
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 144.0
+    box_width = 112.0
+    cx = 960.0
+    cy = 0.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        hide_when_no_media = true
+        layout = "vertical"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        background_color = "surface"
+        background_opacity = 0.80000000000000004
+        background_padding = 10
+        background_radius = 12
+        bar_width = 0.59999999999999998
+        bloom_intensity = 0.5
+        fade_when_idle = true
+        inner_diameter = 0.69999999999999996
+        primary_color = "primary"
+        ring_opacity = 0.80000000000000004
+        rotation_speed = 0.5
+        secondary_color = "secondary"
+        sensitivity = 1.5
+        visualization_mode = "bars_rings"
+        wave_thickness = 1.0
+
+[nightlight]
+enabled = true
+
+[notification]
+border = false
+
+[osd]
+border = false
+orientation = "vertical"
+position_vertical = "center_right"
+
+[plugin_settings."yngwe/wallpaperCarousel"]
+cornerRadius = 10
+expandMultiplier = 300
+expandSelected = true
+itemHeight = 300
+itemWidth = 170
+selectedScale = 100
+wallpaperDirectory = "/home/zieno/Pictures/Wallpapers"
+
+[plugins]
+enabled = [ "noctalia/screen_recorder", "yngwe/wallpaperCarousel" ]
+
+[shell]
+button_borders = false
+card_borders = false
+input_borders = false
+popup_borders = false
+popup_shadows = false
+screen_time_enabled = true
+
+    [shell.launcher]
+    categories = false
+    ignore_mouse = true
+    layout = "simple"
+
+    [shell.panel]
+    borders = false
+    control_center_placement = "floating"
+    control_center_position = "top_center"
+    launcher_position = "bottom_center"
+    session_placement = "floating"
+    session_position = "top_center"
+    shadow = false
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+    wallpaper_show_names = false
+
+    [shell.screen_corners]
+    enabled = true
+
+    [shell.screenshot]
+    directory = "~/Pictures/Screenshots/"
+
+    [shell.session]
+    show_shortcuts = false
+
+[theme]
+mode = "dark"
+pure_black_dark = true
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "foot", "luciole", "mango" ]
+    community_ids = [ "neovim", "fastfetch" ]
+
+[wallpaper]
+sync_transitions = false
+transition = [ "disc", "honeycomb" ]
+transition_duration = 3000
+transition_on_startup = true
+
+    [wallpaper.default]
+    path = "/home/zieno/Pictures/Wallpapers/roses.jpg"
+
+    [wallpaper.last]
+    path = "/home/zieno/Pictures/Wallpapers/roses.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/zieno/Pictures/Wallpapers/roses.jpg"
+
+[widget.battery]
+hide_when_full = true
+hide_when_plugged = true
+show_label = false
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.network]
+show_label = false
+
+[widget.notifications]
+hide_when_no_unread = true
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"
+
+[widget.volume]
+show_label = false
+
+[widget.workspaces]
+hide_when_empty = true
+pill_scale = 0.90000000000000002
+show_labels = false
